@@ -12,7 +12,6 @@ import argparse
 import csv
 import hashlib
 import io
-import subprocess
 import zipfile
 from collections import Counter
 from pathlib import Path
@@ -22,6 +21,17 @@ ROOT = Path(__file__).resolve().parents[3]
 BASE = ROOT / "research/basin-data-audit/results"
 KEY = ("dominant_bcu", "product", "season_name", "crop_production_system")
 ROW_KEY = ("fnid", "product", "season_name", "crop_production_system", "harvest_year")
+SOURCE_COMMIT = "b54ce7a9c3a2e27724c4411fcb423838fd257b1f"
+EXPECTED_ZIP_SHA = {
+    "b": "276f714cb15a7c3e95999c5247900067a350075d00ff40c004cc571f55710659",
+    "v": "9af12ece4d68bb0600f075be553d1ffda3ef6c994033be5d16667ca3df7e13e5",
+}
+EXPECTED_REPO_SHA = {
+    "calendar_qa_v1/clean_3crop_district_season_year_rows.csv": "6f67ca7b02563b61c4c191e738cc4cda8e1412a8a0e59be7b8d0ae77b3d65f96",
+    "climate_panel/district_chirps_v3_monthly_1981_2024_with_anomalies.csv": "16a9cdfadea360e552e24bf3f566d8835770c622dd339b1cf603269026e80170",
+    "season_outcome_crosswalk_v1/EXPLORATORY_not_causal_HarvestStat_x_JRC_x_CHIRPS_yield_weather.csv": "e60b19ff57aa20cbc228ee8eb4ab733b0562402dcff773458b3ecee79be4b7bc",
+    "malawi_rainfed_weather_yield_v1/malawi_812_MAIN_RAINFED_exploratory_weather_yield_input.csv": "1a55579237102437ec45266ce1aab414e7871acd2e7578b08774722e5f4dcc8d",
+}
 
 
 def read_csv(path):
@@ -52,6 +62,10 @@ def main():
     parser.add_argument("--v-zip", required=True, type=Path)
     parser.add_argument("--output", required=True, type=Path)
     args = parser.parse_args()
+    assert sha256(args.b_zip) == EXPECTED_ZIP_SHA["b"], "Different B archive version"
+    assert sha256(args.v_zip) == EXPECTED_ZIP_SHA["v"], "Different V archive version"
+    for path, digest in EXPECTED_REPO_SHA.items():
+        assert sha256(BASE / path) == digest, f"Different repository input version: {path}"
 
     with zipfile.ZipFile(args.b_zip) as b, zipfile.ZipFile(args.v_zip) as v:
         assert b.testzip() is None and v.testzip() is None
@@ -96,7 +110,7 @@ def main():
     assert candidate_ag == 1280
     assert len(joins) == 6 and all(int(row["verified_rows_after_join"]) == 0 for row in joins)
 
-    commit = subprocess.check_output(["git", "-C", str(ROOT), "rev-parse", "HEAD"], text=True).strip()
+    commit = SOURCE_COMMIT
     basins = len({row["BCODE"] for row in ag})
     bcu = len({row["dominant_bcu"] for row in ag})
     rain_bcu = len({row["dominant_bcu"] for row in rain})
