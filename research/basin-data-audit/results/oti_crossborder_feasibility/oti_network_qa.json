@@ -1,0 +1,138 @@
+{
+  "input_sha256": {
+    "harvest": "f659e121e315b9d8656699e4b16421ed3b313e4c8d09d15199452000836dbef9",
+    "boundaries": "259e152dcae5b8629b2b76f789abb114219e07347a1dc1efaf8185281f7d028e",
+    "hydro": "7351b5f5bb38c2012a9293cdd68d11bcd72360187daea1215f59f09c5bae5a33",
+    "crosswalk": "355686d9a14444636abb8d37df8cc23e6941da1423f1b33393d960122956b902",
+    "chirps": "16a9cdfadea360e552e24bf3f566d8835770c622dd339b1cf603269026e80170"
+  },
+  "hydro_level": 6,
+  "hydro_target_hybas_id": "1060915990",
+  "source_districts": [
+    {
+      "fnid": "BJ2015A20506",
+      "BCU_share": 0.9989145250559067,
+      "majority_hybas_id": "1060811590",
+      "majority_share": 0.88061,
+      "centroid_hybas_id": "1060811590"
+    },
+    {
+      "fnid": "BJ2015A20507",
+      "BCU_share": 0.9998430006167389,
+      "majority_hybas_id": "1060811290",
+      "majority_share": 0.79426,
+      "centroid_hybas_id": "1060811290"
+    },
+    {
+      "fnid": "BJ2015A20510",
+      "BCU_share": 0.9998741328295552,
+      "majority_hybas_id": "1060779020",
+      "majority_share": 0.61574,
+      "centroid_hybas_id": "1060779020"
+    },
+    {
+      "fnid": "BJ2015A20511",
+      "BCU_share": 0.9711848052616102,
+      "majority_hybas_id": "1060811590",
+      "majority_share": 0.77238,
+      "centroid_hybas_id": "1060811590"
+    },
+    {
+      "fnid": "BJ2015A20513",
+      "BCU_share": 0.9998742997276917,
+      "majority_hybas_id": "1060779020",
+      "majority_share": 0.72913,
+      "centroid_hybas_id": "1060779020"
+    },
+    {
+      "fnid": "BJ2015A20514",
+      "BCU_share": 0.9874060074508604,
+      "majority_hybas_id": "1060758080",
+      "majority_share": 0.90655,
+      "centroid_hybas_id": "1060758080"
+    },
+    {
+      "fnid": "BJ2015A21103",
+      "BCU_share": 0.9994300488708735,
+      "majority_hybas_id": "1060816410",
+      "majority_share": 0.81616,
+      "centroid_hybas_id": "1060816410"
+    }
+  ],
+  "downstream_region_hydro_overlays": [
+    {
+      "hybas_id": "1060915990",
+      "territory_share": 0.54024,
+      "on_source_to_outlet_route": true,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060926840",
+      "territory_share": 0.17453,
+      "on_source_to_outlet_route": false,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060933920",
+      "territory_share": 0.0933,
+      "on_source_to_outlet_route": true,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060910320",
+      "territory_share": 0.08033,
+      "on_source_to_outlet_route": false,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060894730",
+      "territory_share": 0.0449,
+      "on_source_to_outlet_route": false,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060915980",
+      "territory_share": 0.0304,
+      "on_source_to_outlet_route": false,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060926830",
+      "territory_share": 0.02046,
+      "on_source_to_outlet_route": true,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060961430",
+      "territory_share": 0.01507,
+      "on_source_to_outlet_route": true,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060910430",
+      "territory_share": 0.00066,
+      "on_source_to_outlet_route": false,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060894830",
+      "territory_share": 0.0001,
+      "on_source_to_outlet_route": false,
+      "endo": 0
+    }
+  ],
+  "valid_local_months": {
+    "BJ2015A20506": 528,
+    "BJ2015A20507": 528,
+    "BJ2015A20510": 528,
+    "BJ2015A20511": 528,
+    "BJ2015A20513": 528,
+    "BJ2015A20514": 528,
+    "BJ2015A21103": 528,
+    "GH2018A110": 528,
+    "GH2018A116": 528
+  },
+  "raw_keys_checked": 3867,
+  "output_unique_rows": 11,
+  "caveat": "A connected subbasin does not locate a crop field, intake or water delivery."
+}
