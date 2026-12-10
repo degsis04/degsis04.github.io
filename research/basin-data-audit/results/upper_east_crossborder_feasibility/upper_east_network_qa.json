@@ -1,0 +1,90 @@
+{
+  "input_sha256": {
+    "harvest": "f659e121e315b9d8656699e4b16421ed3b313e4c8d09d15199452000836dbef9",
+    "boundaries": "259e152dcae5b8629b2b76f789abb114219e07347a1dc1efaf8185281f7d028e",
+    "hydro": "7351b5f5bb38c2012a9293cdd68d11bcd72360187daea1215f59f09c5bae5a33",
+    "crosswalk": "355686d9a14444636abb8d37df8cc23e6941da1423f1b33393d960122956b902",
+    "chirps": "16a9cdfadea360e552e24bf3f566d8835770c622dd339b1cf603269026e80170"
+  },
+  "hydro_level": 6,
+  "hydro_target_hybas_id": "1060803360",
+  "source_districts": [
+    {
+      "fnid": "BF2020A21300",
+      "BCU_share": 0.9999999999999992,
+      "majority_hybas_id": "1060727980",
+      "majority_share": 0.76777,
+      "centroid_hybas_id": "1060727980"
+    },
+    {
+      "fnid": "BF2020A24901",
+      "BCU_share": 0.9997213150050788,
+      "majority_hybas_id": "1060699250",
+      "majority_share": 0.72005,
+      "centroid_hybas_id": "1060699250"
+    },
+    {
+      "fnid": "BF2020A25101",
+      "BCU_share": 0.9999999999999996,
+      "majority_hybas_id": "1060792830",
+      "majority_share": 0.62567,
+      "centroid_hybas_id": "1060792830"
+    },
+    {
+      "fnid": "BF2020A25404",
+      "BCU_share": 1.0,
+      "majority_hybas_id": "1060699440",
+      "majority_share": 0.82939,
+      "centroid_hybas_id": "1060699440"
+    }
+  ],
+  "downstream_region_hydro_overlays": [
+    {
+      "hybas_id": "1060803360",
+      "territory_share": 0.43529,
+      "on_source_to_outlet_route": true,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060792840",
+      "territory_share": 0.29318,
+      "on_source_to_outlet_route": true,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060803510",
+      "territory_share": 0.1732,
+      "on_source_to_outlet_route": false,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060792830",
+      "territory_share": 0.06304,
+      "on_source_to_outlet_route": false,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060772590",
+      "territory_share": 0.03306,
+      "on_source_to_outlet_route": false,
+      "endo": 0
+    },
+    {
+      "hybas_id": "1060772440",
+      "territory_share": 0.00223,
+      "on_source_to_outlet_route": true,
+      "endo": 0
+    }
+  ],
+  "valid_local_months": {
+    "BF2020A21300": 528,
+    "BF2020A24901": 528,
+    "BF2020A25101": 528,
+    "BF2020A25404": 528,
+    "GH2018A110": 528,
+    "GH2018A116": 528
+  },
+  "raw_keys_checked": 1622,
+  "output_unique_rows": 7,
+  "caveat": "A connected subbasin does not locate a crop field, intake or water delivery."
+}
