@@ -288,6 +288,8 @@ def main():
         rows.append(out)
 
     assert len(rows) == len({tuple(r[k] for k in KEY) for r in rows}) == 1674
+    assert {(r["dominant_bcu"], r["product"]) for r in rows} == scope
+    assert len({r["BCODE"] for r in rows}) == 22
     assert sum(r["yield_ratio_mismatch_gt20pct_rows"] for r in rows) == 0
     assert {tuple(r[k] for k in KEY) for r in rows if r["pilot_103_existing"]} == pilot_keys
     assert {tuple(r[k] for k in KEY) for r in rows if r["pilot_B_like_numeric_diagnostic"] and r["product"] in {"Rice", "Maize", "Sorghum"}} == pilot_keys
@@ -332,6 +334,8 @@ def main():
         "source_rows": source_count, "source_products": len(source_products),
         "old_catalog_bcu_product_keys": len(scope), "old_catalog_products": 91,
         "old_catalog_bcu": len(scope_bcu), "spatial80_raw_rows": spatial_count,
+        "output_bcu_product_coverage_exact": True, "output_bcu": len({r["dominant_bcu"] for r in rows}),
+        "output_basins": len({r["BCODE"] for r in rows}),
         "spatial80_valid_full_rows": full_valid, "seasonal_strata": len(rows),
         "unique_source_keys": len(raw_keys), "unique_catalog_keys": len(rows),
         "country_crop_year_coverage_upper_bound_pass": True,
