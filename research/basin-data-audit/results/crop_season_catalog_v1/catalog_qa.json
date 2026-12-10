@@ -1,0 +1,54 @@
+{
+  "input_sha256": {
+    "harveststat": "f659e121e315b9d8656699e4b16421ed3b313e4c8d09d15199452000836dbef9",
+    "crosswalk": "355686d9a14444636abb8d37df8cc23e6941da1423f1b33393d960122956b902",
+    "dominant": "17d826cdb17fac09387c6bb7313e1e3828f12b3b9d264495147b399e9212e077",
+    "existing_catalog": "fb7223d2665936ee20159d0fd75640c5e5fa7b61840bdfe35e074b61343d53ec",
+    "coverage": "2431adaca7936b1de279b6e2ac8243f2e46a6fab495ffb30df2aae0b3ecb8454"
+  },
+  "pilot_103_member_sha256": "b451d7c058b5e7821674162e4c95140eb404e94354ebf31b5cc2a970fea8ab6e",
+  "upstream_commit": "5b62fb5",
+  "b_handoff_zip_sha256": "276f714cb15a7c3e95999c5247900067a350075d00ff40c004cc571f55710659",
+  "repo_base_commit": "b54ce7a9c3a2e27724c4411fcb423838fd257b1f",
+  "source_rows": 217487,
+  "source_products": 92,
+  "old_catalog_bcu_product_keys": 1124,
+  "old_catalog_products": 91,
+  "old_catalog_bcu": 63,
+  "spatial80_raw_rows": 145670,
+  "output_bcu_product_coverage_exact": true,
+  "output_bcu": 63,
+  "output_basins": 22,
+  "spatial80_valid_full_rows": 134300,
+  "seasonal_strata": 1674,
+  "unique_source_keys": 217487,
+  "unique_catalog_keys": 1674,
+  "country_crop_year_coverage_upper_bound_pass": true,
+  "pilot_exact_reconciliation": true,
+  "pilot_existing_keys": 103,
+  "diagnostic_pass_total": 450,
+  "new_nonpilot_product_candidate_strata": 347,
+  "new_nonpilot_product_candidate_products": 57,
+  "new_nonpilot_product_candidate_bcu": 40,
+  "new_candidate_bcu_outside_pilot40": 2,
+  "new_candidate_basins_outside_pilot17": 2,
+  "status_counts": {
+    "EXCLUDED_NUMERIC": 979,
+    "PROVISIONAL_NEW_NUMERIC": 347,
+    "PROVISIONAL_GAPPY": 34,
+    "DESCRIPTIVE_ONLY": 211,
+    "EXISTING_PILOT_B103": 103
+  },
+  "period_and_rules": {
+    "benchmark_window": "1981–2024",
+    "district": "at least 8 valid years and longest run >=5",
+    "A_comparison": ">=2 qualified districts, >=10 years with >=2 valid districts, longest two-district run >=6",
+    "B_comparison": "A plus gap fraction <=0.30 between first/last two-district years; diagnostic only for new crops",
+    "full_source_years": "1960–2026 retained separately",
+    "spatial": "maximum BCU polygon area fraction >=0.80"
+  },
+  "output_sha256": {
+    "seasonal_series_all_products.csv": "e9941d5cbd0daf6a9c9d8a223aab92a3811b9141d3b2cafd022052fd94163840",
+    "new_candidate_examples.csv": "0ec5654b37ada0fe36bd43e5f571984fadf9aef399226ec9ee894754116aed17"
+  }
+}

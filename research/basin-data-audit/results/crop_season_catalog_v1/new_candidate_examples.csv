@@ -1,0 +1,21 @@
+BCODE,dominant_bcu,country_code,product,season_name,crop_production_system,qualified_districts_8years_run5,valid_district_years_1981_2024,two_district_years,two_district_longest,two_district_internal_missing,two_district_gap_fraction,new_bcu_vs_pilot40,new_basin_vs_pilot17,decision_status
+SANA,SANA_CMR,CM,Banana,Annual,none,3,61,11,11,0,0.0,True,True,PROVISIONAL_NEW_NUMERIC
+CROS,CROS_CMR,CM,Cassava,Annual,none,2,22,11,11,0,0.0,True,True,PROVISIONAL_NEW_NUMERIC
+SANA,SANA_CMR,CM,Cassava,Annual,none,5,73,11,11,0,0.0,True,True,PROVISIONAL_NEW_NUMERIC
+SANA,SANA_CMR,CM,Groundnuts (In Shell),1st Season,none,4,75,11,11,0,0.0,True,True,PROVISIONAL_NEW_NUMERIC
+SANA,SANA_CMR,CM,Taro,Annual,none,6,86,11,11,0,0.0,True,True,PROVISIONAL_NEW_NUMERIC
+SANA,SANA_CMR,CM,Yams,Annual,none,4,78,11,11,0,0.0,True,True,PROVISIONAL_NEW_NUMERIC
+SANA,SANA_CMR,CM,Sweet Potatoes,2nd Season,none,3,49,10,10,0,0.0,True,True,PROVISIONAL_NEW_NUMERIC
+CROS,CROS_CMR,CM,Yams,Annual,none,2,21,10,10,0,0.0,True,True,PROVISIONAL_NEW_NUMERIC
+NILE,NILE_SDN,SD,Millet,Main,traditional_rainfed,9,329,43,43,0,0.0,False,False,PROVISIONAL_NEW_NUMERIC
+LKCH,LKCH_SDN,SD,Millet,Main,traditional_rainfed,2,85,42,42,0,0.0,False,False,PROVISIONAL_NEW_NUMERIC
+VOLT,VOLT_BFA,BF,Cowpea,Main,Rainfed (PS),31,1012,40,40,0,0.0,False,False,PROVISIONAL_NEW_NUMERIC
+NILE,NILE_SDN,SD,Wheat,Annual,irrigated,3,117,42,38,2,0.045455,False,False,PROVISIONAL_NEW_NUMERIC
+ORAN,ORAN_LSO,LS,Wheat,Summer,All (PS),9,346,39,37,4,0.093023,False,False,PROVISIONAL_NEW_NUMERIC
+LKCH,LKCH_NER,NE,Millet,Main,Rainfed (PS),11,403,37,37,0,0.0,False,False,PROVISIONAL_NEW_NUMERIC
+NGER,NGER_NER,NE,Millet,Main,Rainfed (PS),44,1624,37,37,0,0.0,False,False,PROVISIONAL_NEW_NUMERIC
+LKCH,LKCH_NER,NE,Cowpea,Main,Rainfed (PS),11,358,36,36,0,0.0,False,False,PROVISIONAL_NEW_NUMERIC
+NGER,NGER_NER,NE,Cowpea,Main,Rainfed (PS),42,1471,36,36,0,0.0,False,False,PROVISIONAL_NEW_NUMERIC
+ORAN,ORAN_LSO,LS,Beans (mixed),Summer,All (PS),10,345,36,35,6,0.142857,False,False,PROVISIONAL_NEW_NUMERIC
+ORAN,ORAN_LSO,LS,Pea,Summer,All (PS),10,314,36,35,6,0.142857,False,False,PROVISIONAL_NEW_NUMERIC
+SENG,SENG_SEN,SN,Millet,Main,none,7,191,35,35,0,0.0,False,False,PROVISIONAL_NEW_NUMERIC
