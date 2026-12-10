@@ -1,0 +1,3 @@
+pair,downstream_fnid,upstream_majority_connected_districts,comparison_products,all_comparison_products_same_years,same_years_list,local_CHIRPS_valid_months
+Benin_to_Ghana_Oti,GH2018A116,7,Cassava;Yams;Maize;Sorghum,15,1997;1998;1999;2000;2001;2002;2003;2004;2005;2006;2007;2019;2020;2021;2022,528
+Burkina_to_Ghana_Upper_East,GH2018A110,4,Maize;Rice;Groundnuts (In Shell);Millet;Sorghum,15,1997;1998;1999;2000;2001;2002;2003;2004;2005;2006;2007;2008;2020;2021;2022,528
