@@ -45,7 +45,7 @@
     "spatial": "maximum BCU polygon area fraction >=0.80"
   },
   "output_sha256": {
-    "seasonal_series_all_products.csv": "6d511924e866963648399e8cd8685618bbf76e1a742f4763c73ff08b7b498473",
-    "new_candidate_examples.csv": "4f40e410a4603664805855f0b941eb084e4179b97baf6e8f2edcead5319b3434"
+    "seasonal_series_all_products.csv": "e9941d5cbd0daf6a9c9d8a223aab92a3811b9141d3b2cafd022052fd94163840",
+    "new_candidate_examples.csv": "0ec5654b37ada0fe36bd43e5f571984fadf9aef399226ec9ee894754116aed17"
   }
 }
