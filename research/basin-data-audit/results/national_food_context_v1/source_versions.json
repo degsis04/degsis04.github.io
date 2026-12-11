@@ -1,0 +1,16 @@
+{
+  "pr18_catalog": {
+    "ref": "7fc7876da16f72205fbd9649875294a1c51ac47c",
+    "path": "research/basin-data-audit/results/crop_season_catalog_v1/seasonal_series_all_products.csv",
+    "sha256": "e9941d5cbd0daf6a9c9d8a223aab92a3811b9141d3b2cafd022052fd94163840",
+    "rows": 1674,
+    "extracted_sha256": "c83f9cb302fb9178f035f2acfe284026b895a06378bbcee2eeb9d6f57132e08a"
+  },
+  "pr21_pairs": {
+    "ref": "d792c9d93ecb82ecfc8407912df5472fe9eb1996",
+    "path": "research/basin-data-audit/results/crossborder_reach_screen_v1/all_considered_directed_pairs.csv",
+    "sha256": "2db46054f35a2fb71adc09f7a867b0d800c8925301d618bf51641157b6a7f122",
+    "rows": 3047,
+    "extracted_sha256": "c1470aad8e9c9a16fffec321ec54691b360ad3625554ab1faeb80beef8f154f7"
+  }
+}

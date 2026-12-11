@@ -1,0 +1,39 @@
+name: National food context official FAOSTAT 2010-2024
+on:
+  push:
+    branches:
+      - codex/national-food-context-20261212
+    paths:
+      - '.github/workflows/national-food-context-v1.yml'
+      - 'research/basin-data-audit/scripts/faostat_food_context_inventory.py'
+      - 'research/basin-data-audit/scripts/build_national_food_context_v1.py'
+  workflow_dispatch:
+permissions:
+  contents: write
+jobs:
+  official-food-context:
+    runs-on: ubuntu-latest
+    timeout-minutes: 25
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+      - name: Inventory official data and build checked results
+        run: |
+          python research/basin-data-audit/scripts/faostat_food_context_inventory.py
+          if test -f research/basin-data-audit/scripts/build_national_food_context_v1.py; then
+            python research/basin-data-audit/scripts/build_national_food_context_v1.py
+          fi
+      - name: Commit only new national food context results
+        if: success()
+        run: |
+          git config user.name 'github-actions[bot]'
+          git config user.email '41898282+github-actions[bot]@users.noreply.github.com'
+          git add research/basin-data-audit/results/national_food_context_v1/
+          git diff --cached --quiet || (git commit -m 'data: verify current FAOSTAT food balances and national context' && git pull --rebase && git push)
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with:
+          name: national-food-context-inventory-and-output
+          path: research/basin-data-audit/results/national_food_context_v1/

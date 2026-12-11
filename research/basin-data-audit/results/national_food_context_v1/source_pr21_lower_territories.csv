@@ -1,0 +1,46 @@
+lower_fnid,lower_country,lower_admin1,lower_admin2,basin,lower_bcu,lower_qualifying_product_names
+BF2020A25204,BF,Est,Kompienga,VOLT,VOLT_BFA,Bambara groundnut;Cotton;Cowpea;Groundnuts (In Shell);Maize;Millet;Rice;Sesame Seed;Sorghum;Sorghum (Red);Soybean;Sweet Potatoes
+BJ2015A20507,BJ,Atacora,Cobly,VOLT,VOLT_BEN,Bambara groundnut;Cassava;Chili Pepper;Cotton;Cowpea;Fonio;Goussi;Groundnuts (In Shell);Maize;Millet;Okras;Rice;Sesame Seed;Sorghum;Soybean;Sweet Potatoes;Tobacco;Tomato;Yams
+BJ2015A20704,BJ,Alibori,Karimama,NGER,NGER_BEN,Bambara groundnut;Cassava;Chili Pepper;Cotton;Cowpea;Groundnuts (In Shell);Maize;Millet;Okras;Onions;Potato;Rice;Sorghum;Soybean;Sweet Potatoes;Tomato;Yams
+GH2018A106,GH,Northern,,VOLT,VOLT_GHA,Cassava;Cowpea;Groundnuts (In Shell);Maize;Millet;Rice;Sorghum;Soybean;Yams
+GH2018A107,GH,Volta,,VOLT,VOLT_GHA,Banana;Cassava;Cowpea;Maize;Rice;Sorghum;Taro;Yams
+GH2018A110,GH,Upper East,,VOLT,VOLT_GHA,Cowpea;Groundnuts (In Shell);Maize;Millet;Rice;Sorghum;Soybean
+GH2018A116,GH,Oti,,VOLT,VOLT_GHA,Banana;Cassava;Cowpea;Maize;Rice;Sorghum;Taro;Yams
+MR1990A110,MR,Guidimaka,,SENG,SENG_MRT,Maize;Rice;Sorghum
+NE2012A20205,NE,Diffa,Bosso,LKCH,LKCH_NER,Cabbage;Cowpea;Groundnuts (In Shell);Lettuce;Millet;Sorghum;Sorrel;Tomato
+NE2012A20603,NE,Tillaberi,Kollo,NGER,NGER_NER,Bambara groundnut;Cabbage;Chili Pepper;Cowpea;Groundnuts (In Shell);Lettuce;Millet;Okras;Rice;Sesame Seed;Sorghum;Sorrel
+NE2012A20615,NE,Tillaberi,Bankilare,NGER,NGER_NER,Bambara groundnut;Cabbage;Cowpea;Groundnuts (In Shell);Lettuce;Millet;Okras;Sesame Seed;Sorghum;Sorrel
+NE2012A20617,NE,Tillaberi,Tillaberi,NGER,NGER_NER,Cowpea;Lettuce;Millet;Okras;Rice;Sesame Seed;Sorghum
+NG1996A102,NG,Adamawa,,NGER,NGER_NGA,Cassava;Cotton;Cowpea;Groundnuts (In Shell);Maize;Millet;Okras;Rice;Sesame Seed;Sorghum;Soybean;Taro;Tomato;Yams
+NG1996A104,NG,Anambra,,NGER,NGER_NGA,Cassava;Cowpea;Maize;Melon;Rice;Taro;Tomato;Yams
+NG1996A122,NG,Kebbi,,NGER,NGER_NGA,Cotton;Cowpea;Groundnuts (In Shell);Maize;Millet;Okras;Onions;Rice;Sesame Seed;Sorghum;Soybean;Tomato
+NG1996A123,NG,Kogi,,NGER,NGER_NGA,Cassava;Cowpea;Groundnuts (In Shell);Maize;Millet;Okras;Rice;Sesame Seed;Sorghum;Soybean;Taro;Yams
+NG1996A124,NG,Kwara,,NGER,NGER_NGA,Cassava;Cowpea;Groundnuts (In Shell);Maize;Melon;Millet;Okras;Rice;Sesame Seed;Sorghum;Soybean;Taro;Yams
+NG1996A127,NG,Niger,,NGER,NGER_NGA,Cassava;Cowpea;Groundnuts (In Shell);Maize;Melon;Millet;Okras;Rice;Sesame Seed;Sorghum;Soybean;Taro;Tomato;Yams
+NG1996A132,NG,Plateau,,NGER,NGER_NGA,Cassava;Cotton;Cowpea;Groundnuts (In Shell);Maize;Millet;Rice;Sesame Seed;Sorghum;Soybean;Taro;Yams
+NG1996A134,NG,Sokoto,,NGER,NGER_NGA,Cassava;Cotton;Cowpea;Groundnuts (In Shell);Maize;Millet;Okras;Onions;Rice;Sesame Seed;Sorghum;Soybean;Tomato
+SD2013A107,SD,South Kordofan,,NILE,NILE_SDN,Cotton (American);Groundnuts (In Shell);Millet;Sesame Seed;Sorghum
+SD2013A108,SD,Blue Nile,,NILE,NILE_SDN,Cotton (American);Millet;Sesame Seed;Sorghum;Sunflower Seed
+SD2013A109,SD,White Nile,,NILE,NILE_SDN,Cotton (Acala);Groundnuts (In Shell);Millet;Sesame Seed;Sorghum;Wheat
+SD2013A114,SD,Sinnar,,NILE,NILE_SDN,Millet;Sesame Seed;Sorghum;Sunflower Seed
+SD2013A115,SD,Gezira,,NILE,NILE_SDN,Cotton (Acala);Groundnuts (In Shell);Millet;Sesame Seed;Sorghum;Wheat
+SO1990A22003,SO,Hiiraan,Jalalaqsi,JUBA,JUBA_SOM,Chili Pepper;Maize;Onions;Sesame Seed;Sorghum;Tomato;Watermelon
+SO1990A22303,SO,Lower Shabelle,Baraawe,JUBA,JUBA_SOM,Cowpea;Maize;Sesame Seed
+SO1990A22306,SO,Lower Shabelle,Sablaale,JUBA,JUBA_SOM,Cowpea;Maize;Sesame Seed
+SO1990A22403,SO,Bay,Diinsoor,JUBA,JUBA_SOM,Cowpea;Groundnuts (In Shell);Maize;Sesame Seed;Sorghum
+SO1990A22701,SO,Middle Juba,Bu'aale,JUBA,JUBA_SOM,Cowpea;Maize;Sesame Seed;Sorghum
+SO1990A22702,SO,Middle Juba,Jilib,JUBA,JUBA_SOM,Cowpea;Maize;Sesame Seed;Sorghum
+SO1990A22802,SO,Lower Juba,Afmadow,JUBA,JUBA_SOM,Cowpea;Maize;Sesame Seed;Sorghum
+SS2011A111,SS,Upper Nile,,NILE,NILE_SSD,Cereal Crops;Cotton (Acala);Millet;Sorghum
+TG2009A20101,TG,Kara,Bassar,VOLT,VOLT_TGO,Maize;Millet;Sorghum
+TG2009A20107,TG,Kara,Dankpen,VOLT,VOLT_TGO,Maize;Millet;Sorghum
+TG2009A20401,TG,Savanes,Tône,VOLT,VOLT_TGO,Maize;Millet;Sorghum
+TG2009A20402,TG,Savanes,Oti,VOLT,VOLT_TGO,Maize;Millet;Sorghum
+TG2009A20403,TG,Savanes,Kpendjal,VOLT,VOLT_TGO,Maize;Millet;Sorghum
+TG2009A20404,TG,Savanes,Tandjouaré,VOLT,VOLT_TGO,Maize;Millet;Sorghum
+TG2009A20405,TG,Savanes,Cinkassé,VOLT,VOLT_TGO,Maize;Millet;Sorghum
+ZM2011A20506,ZM,Lusaka,Lusaka,ZAMB,ZAMB_ZMB,Beans (mixed);Cottonseed;Cowpea;Maize;Potato;Sorghum;Soybean;Sunflower Seed;Sweet Potatoes;Wheat
+ZM2011A20511,ZM,Lusaka,Chongwe,ZAMB,ZAMB_ZMB,Bambara groundnut;Beans (mixed);Cottonseed;Cowpea;Maize;Millet;Potato;Rice;Sorghum;Soybean;Sunflower Seed;Sweet Potatoes;Wheat
+ZM2011A20903,ZM,Southern,Gwembe,ZAMB,ZAMB_ZMB,Bambara groundnut;Cottonseed;Cowpea;Maize;Millet;Sorghum;Sweet Potatoes
+ZM2011A20911,ZM,Southern,Siavonga,ZAMB,ZAMB_ZMB,Cottonseed;Cowpea;Maize;Millet;Sorghum;Sunflower Seed
+ZM2011A20912,ZM,Southern,Sinazongwe,ZAMB,ZAMB_ZMB,Beans (mixed);Cottonseed;Cowpea;Maize;Millet;Sorghum;Soybean;Sunflower Seed
