@@ -1,0 +1,66 @@
+{
+  "sha256": {
+    "harvest": "f659e121e315b9d8656699e4b16421ed3b313e4c8d09d15199452000836dbef9",
+    "boundary": "259e152dcae5b8629b2b76f789abb114219e07347a1dc1efaf8185281f7d028e",
+    "crosswalk": "355686d9a14444636abb8d37df8cc23e6941da1423f1b33393d960122956b902",
+    "catalog": "e9941d5cbd0daf6a9c9d8a223aab92a3811b9141d3b2cafd022052fd94163840",
+    "monthly": "16a9cdfadea360e552e24bf3f566d8835770c622dd339b1cf603269026e80170",
+    "calendar": "c913a629bf11d998d46097082a55ee784fd9b05d60a4e4545df7e2f302ec36be",
+    "hydro": "82d79a64a13e174da3e6beb8cc208d090cc4ab6b64c5c98d525ef14256526d9c"
+  },
+  "catalog_strata": 1674,
+  "catalog_bcu": 63,
+  "catalog_basins": 22,
+  "hydro_polygons": 3597,
+  "dominant_fnid_ge80": 685,
+  "source_keys_checked": 145670,
+  "intersection_geometry_repairs": 2,
+  "lower_strata": 13637,
+  "pair_rows": 3047,
+  "basins_with_cross_country_catalog_territories": [
+    "CNGO",
+    "CROS",
+    "JUBA",
+    "LKCH",
+    "LKTK",
+    "LMPO",
+    "MONO",
+    "NGER",
+    "NILE",
+    "ORAN",
+    "SENG",
+    "VOLT",
+    "ZAMB"
+  ],
+  "basins_without_cross_country_catalog_territories": [
+    "AWSH",
+    "BENT",
+    "GAMB",
+    "GLNA",
+    "KMOE",
+    "LKCW",
+    "MOAX",
+    "OUEM",
+    "SANA"
+  ],
+  "gate_counts": {
+    "NO_VERIFIED_DIRECTED_LINK": 2737,
+    "SAME_SUBBASIN_ORDER_UNRESOLVED": 51,
+    "DIRECTIONAL_GEOGRAPHY_AND_OUTCOME": 90,
+    "DIRECTIONAL_BUT_NO_THREE_CROP_PANEL": 114,
+    "CENTROID_ONLY_SPATIAL_QA_NEEDED": 55
+  },
+  "weather_gate_counts": {
+    "DATA_OR_GEOMETRY_GATE_PENDING": 2986,
+    "ELIGIBLE_WEATHER_INDEX_CONSTRUCTION": 61
+  },
+  "distinct_lower_fnids": 612,
+  "directed_lower_product_year_rows": 2129,
+  "bcu_coverage_rows": 63,
+  "bcu_status_counts": {
+    "NO_OTHER_COUNTRY_BCU_IN_CATALOG": 9,
+    "CONSIDERED": 54
+  },
+  "unique_pair_keys": 3047,
+  "note": "BCU and pair rows are not independent rainfall shocks. Negative or unjoined status is not proof of no river/water data."
+}
