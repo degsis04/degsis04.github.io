@@ -1,0 +1,10 @@
+{
+  "pair_csv_sha256": "2db46054f35a2fb71adc09f7a867b0d800c8925301d618bf51641157b6a7f122",
+  "shortlist_csv_sha256": "53a8f2c1beea8dc17aaabd20001c6457ce4d524ba35ef12c0f94cd7f821816e2",
+  "shortlisted_routes": 5,
+  "weather_ready_distinct_lower": 30,
+  "upper_east_diagnostic_rank_by_unadjusted_three_product_run": 26,
+  "upper_east_diagnostic_run_years": 16,
+  "upper_east_prior_homogeneous_pilot_years": 12,
+  "ranking_note": "Unadjusted rank is not a quality ranking; MOFA source conflict and category changes bar using 16 as homogeneous pilot years."
+}

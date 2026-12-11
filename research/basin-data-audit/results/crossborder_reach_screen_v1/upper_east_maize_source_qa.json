@@ -1,0 +1,8 @@
+{
+  "harvest_sha256": "f659e121e315b9d8656699e4b16421ed3b313e4c8d09d15199452000836dbef9",
+  "mofa_fixture_sha256": "8b76bcb562ba504b081ab60cea63eaa1621f0e1d1747596f6f4fff0540cc6c56",
+  "years": 11,
+  "years_disagreement_over_20pct": 11,
+  "same_area_2000_2001": true,
+  "source_conflict": "CAUSE_UNRESOLVED; do not treat source ratio as independent validation"
+}
